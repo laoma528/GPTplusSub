@@ -1,4 +1,4 @@
-# 2027年最新 ChatGPT Plus/Pro 国内订阅充值教程：Apple 礼品卡与第三方代充
+# 2027年最新 ChatGPT Plus/Pro 国内充值教程：Apple 礼品卡与第三方代充
 
 <p>
   <a href="https://deepwiki.com/laoma528/GPTplusSub"><img src="https://img.shields.io/badge/Ask-DeepWiki-1F6FEB?style=flat-square" alt="Ask DeepWiki" height="24"></a>
