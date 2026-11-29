@@ -226,7 +226,7 @@ ProdClub 的开通、Session、订单和售后说明已经整理进本站的[下
 
 - **ProdClub充值站：**[prodclub.ai](https://prodclub.ai/r/NJJU47?src=pcgithub)
 - **ProdClub品牌站：**[prodclub.vip](https://prodclub.vip/)
-- **ProdClub品牌站：**[https://github.com/laoma528/ProdClub](https://github.com/laoma528/ProdClub)
+- **ProdClub仓库：**[https://github.com/laoma528/ProdClub](https://github.com/laoma528/ProdClub)
 
 ## 教程访问入口
 
