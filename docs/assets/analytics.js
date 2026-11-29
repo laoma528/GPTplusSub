@@ -1,6 +1,9 @@
 (() => {
   const measurementId = "G-SY5YCTVBY0";
-  const serviceUrl = "https://prodclub.ai/r/NJJU47?src=gptsub";
+  const serviceUrls = new Set([
+    "https://prodclub.ai/r/NJJU47?src=gptsub",
+    "https://prodclub.vip/",
+  ]);
   const path = window.location.pathname;
   const filename = path.split("/").pop() || "index.html";
   const pageId = filename === "index.html"
@@ -28,7 +31,7 @@
 
   document.addEventListener("click", (event) => {
     const link = event.target.closest("a[data-service-placement]");
-    if (!link || link.href !== serviceUrl) return;
+    if (!link || !serviceUrls.has(link.href)) return;
     window.gtag("event", "service_click", {
       page_id: pageId,
       placement: link.dataset.servicePlacement,

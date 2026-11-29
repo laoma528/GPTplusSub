@@ -7,6 +7,7 @@ import sys
 
 root = Path(__file__).resolve().parents[1]
 allowed = "https://prodclub.ai/r/NJJU47?src=gptsub"
+brand = "https://prodclub.vip/"
 brand_github_footer = "- **ProdClub充值站：**[prodclub.ai](https://prodclub.ai/r/NJJU47?src=pcgithub)"
 brand_github_footer_formats = {brand_github_footer, brand_github_footer.removeprefix("- ") + "<br>"}
 # This download article needs the exact download endpoints and source citation.
@@ -15,7 +16,7 @@ download_article_urls = {
     "https://prodclub.xyz/api/v1/downloads/codex-windows",
     "https://prodclub.xyz/api/v1/downloads/codex-windows?arch=arm64",
 }
-url_pattern = re.compile(r"(?:https?:)?//(?:www\.)?prodclub\.(?:xyz|ai)(?![a-z0-9.-])[^\s\"'<>)]*", re.I)
+url_pattern = re.compile(r"(?:https?:)?//(?:www\.)?prodclub\.(?:xyz|ai|vip)(?![a-z0-9.-])[^\s\"'<>)]*", re.I)
 public_files = [root / "README.md", *sorted((root / "docs").glob("*.html"))]
 public_files += sorted((root / "docs" / "assets").glob("*.js"))
 violations = []
@@ -30,7 +31,7 @@ class ServiceLinkParser(HTMLParser):
         if tag != "a":
             return
         attrs = dict(attrs)
-        if attrs.get("href") != allowed:
+        if attrs.get("href") not in {allowed, brand}:
             return
         if not (attrs.get("data-service-placement") or "").strip():
             line, _ = self.getpos()
@@ -50,7 +51,7 @@ for path in public_files:
                 continue
             if path == root / "docs" / "codex-windows.html" and url in download_article_urls:
                 continue
-            if url.rstrip("。，；、") != allowed:
+            if url.rstrip("。，；、") not in {allowed, brand}:
                 violations.append(f"{path.relative_to(root)}:{number}: {url}")
 
 if violations:
