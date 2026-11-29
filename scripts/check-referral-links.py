@@ -8,6 +8,7 @@ import sys
 root = Path(__file__).resolve().parents[1]
 allowed = "https://prodclub.ai/r/NJJU47?src=gptsub"
 brand_github_footer = "- **ProdClub充值站：**[prodclub.ai](https://prodclub.ai/r/NJJU47?src=pcgithub)"
+brand_github_footer_formats = {brand_github_footer, brand_github_footer.removeprefix("- ") + "<br>"}
 # This download article needs the exact download endpoints and source citation.
 download_article_urls = {
     "https://prodclub.xyz/download/codex",
@@ -45,7 +46,7 @@ for path in public_files:
         ServiceLinkParser(path).feed(content)
     for number, line in enumerate(content.splitlines(), 1):
         for url in url_pattern.findall(line):
-            if path == root / "README.md" and line == brand_github_footer:
+            if path == root / "README.md" and line in brand_github_footer_formats:
                 continue
             if path == root / "docs" / "codex-windows.html" and url in download_article_urls:
                 continue
