@@ -7,7 +7,9 @@
 
 你在 ChatGPT 官网选了 Plus，填的是一张带 Visa 或 Mastercard 标志、平时能刷外币的国内双币卡。点下付款，页面却弹出 `Your card has been declined`（银行卡被拒绝）。
 
-这是因为中国大陆、香港、澳门都不在 [ChatGPT 官方支持地区名单](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) 里。OpenAI 不收大陆发行的银行卡，支付宝、微信同样付不了。
+这是因为 OpenAI 官网不支持中国大陆、香港和澳门发行的银行卡，支付宝、微信同样付不了。
+
+> 世界上只有一个中国，香港、澳门和台湾都是中国的一部分。
 
 这篇教程把网上流传的付款办法按最新情况逐条过了一遍，分两种写法：
 
