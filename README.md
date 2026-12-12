@@ -1,4 +1,4 @@
-# 2027年最新 ChatGPT Plus/Pro 国内充值教程：Apple 礼品卡与第三方代充
+# 国内怎么开通 ChatGPT Plus/Pro：ChatGPT代充与Apple礼品卡教程（2027年最新）
 
 <p>
   <a href="https://deepwiki.com/laoma528/GPTplusSub"><img src="https://img.shields.io/badge/Ask-DeepWiki-1F6FEB?style=flat-square" alt="Ask DeepWiki" height="24"></a>
@@ -18,7 +18,15 @@
 
 下文以 Plus 为例，Pro 的差别单独标出。
 
-**想用三方代充？** [直接查看教程：充值到自己的账号 ↓](#路线二三方代充丨充值到自己的账号)
+**先按你的情况选路线：**
+
+| 你的情况 | 看哪一节 |
+| --- | --- |
+| 没有海外银行卡，想用支付宝开通 | [路线二：ChatGPT代充到自己的账号 ↓](#路线二三方代充丨充值到自己的账号) |
+| 有 iPhone / iPad，想自己充值 | [路线一：Apple 礼品卡内购 ↓](#路线一支付宝买-apple-礼品卡在-iphone-内购) |
+| 已经有 Plus，想续费 | [续费、取消和退款教程](https://gpt.528.im/billing.html) |
+| 已付款但账号还没到账 | [订单、开通、退款排障](https://gpt.528.im/order-help.html) |
+| 不确定选 Plus 还是 Pro、要花多少钱 | [常见问题 ↓](#常见问题) |
 
 ## 路线一：支付宝买 Apple 礼品卡，在 iPhone 内购
 
@@ -188,29 +196,45 @@ ProdClub 提供支付宝代充，Plus 权益进入自己的 ChatGPT 个人账号
 
 ## 常见问题
 
-**没有海外银行卡，能用支付宝充值吗？**
+### ChatGPT代充靠谱吗？
 
-ChatGPT 官网没有面向中国大陆的支付宝直付入口。可以走 Apple 礼品卡 iPhone 内购，或者用 ProdClub 支付宝代充到自己账号。见[支付宝买 Apple 礼品卡](https://gpt.528.im/alipay-apple-gift-card.html)和[支付宝购买 Plus 完整教程](https://gpt.528.im/alipay-plus.html)。
+代充本身是第三方替你付款、会员开在你自己账号上，靠不靠谱看平台做法。下单前核对四条：是不是充到本人账号、要不要账号密码、订单能不能查、失败退不退款。下单前要你交密码或验证码的，直接放弃。本文路线二的 ProdClub 是本人账号开通、不需要密码、订单页提交一次 Session、充值失败原路全额退款、质保 30 天。更细的核对清单见[代充平台怎么选](https://prodclub.vip/tutorials/how-to-choose-topup-platform)。
 
-**代充会换账号吗？需要提供账号密码吗？**
+### ChatGPT Plus可以用支付宝开通吗？
 
-不会。权益充值到你自己的 ChatGPT 账号，不换号、不共享，不需要提供账号密码，只在原订单提交一次 Session，系统自动开通。见[Session 逐步教程](https://gpt.528.im/session.html)。
+ChatGPT 官网没有面向中国大陆的支付宝直付入口。国内用支付宝开通有两条路：Apple 礼品卡 iPhone 内购，或者 ProdClub 支付宝代充到自己账号。见[支付宝买 Apple 礼品卡](https://gpt.528.im/alipay-apple-gift-card.html)和[支付宝购买 Plus 完整教程](https://gpt.528.im/alipay-plus.html)。
 
-**开通需要多久？**
+### GPT Plus代充需要提供账号密码吗？会换账号吗？
+
+不需要，也不会换号。权益充值到你自己的 ChatGPT 账号，不换号、不共享，只在原订单提交一次 Session，系统自动开通。见[Session 逐步教程](https://gpt.528.im/session.html)。
+
+### ChatGPT Plus多少钱？
+
+官方月费 20 美元，Pro 官方分 100、200、500 美元三档。国内代充的价格以商品页结算为准，从 [ProdClub 品牌官网](https://prodclub.vip/) 进入或填写 VIP优惠码 `NJJU47` 按优惠价结算，付款前核对订单里的实付金额。各档差别见[ChatGPT 会员多少钱](https://prodclub.vip/tutorials/chatgpt-price)，优惠码用法见[ProdClub 优惠码](https://prodclub.vip/vip-code)。
+
+### 代充后聊天记录还在吗？
+
+在。代充是给本人账号开通会员，原来的聊天记录、记忆和项目都不变。记录不在的是成品号和共享号，那是别人的账号。
+
+### ChatGPT代充开通需要多久？
 
 提交 Session 后系统自动开通，商家说明通常一两分钟到账，实际进度以订单页为准。见[支付宝购买 Plus 完整教程](https://gpt.528.im/alipay-plus.html)。
 
-**账号已经是 Plus，可以直接买来续费吗？**
+### 账号已经是 Plus，可以直接买来续费吗？
 
 不可以。本文介绍的 Plus 商品只支持个人免费账号，不能覆盖、叠加或提前续费。等账号回到 Free 再下单，iOS 内购还要确认实际宽限期已结束。见[续费、取消和退款教程](https://gpt.528.im/billing.html)。
 
-**钱付了，账号还是 Free，怎么办？**
+### 钱付了，账号还是 Free，怎么办？
 
 先确认登录的是原账号，再分别核对付款记录、订单状态和账号套餐，不要马上重复下单。见[订单、开通、退款排障](https://gpt.528.im/order-help.html)。
 
-**Plus 和 Pro 怎么选？**
+### ChatGPT Pro代充和Plus怎么选？
 
 大多数人选 Plus 就够了。经常达到用量上限再考虑 Pro。充值站的 5x、20x、50x 三档，分别对应 Pro 100、Pro 200、Pro 500 商品，价格与开通条件以商品页为准。见[官方套餐对比](https://chatgpt.com/pricing/)。
+
+### ChatGPT Plus包含API额度吗？
+
+不包含。Plus 是 ChatGPT 产品订阅，OpenAI API 是另一套独立计费体系，充了 Plus 不能拿来调 API。
 
 ## 来源与维护
 
