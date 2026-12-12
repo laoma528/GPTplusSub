@@ -198,7 +198,7 @@ ProdClub 提供支付宝代充，Plus 权益进入自己的 ChatGPT 个人账号
 
 ### ChatGPT代充靠谱吗？
 
-代充本身是第三方替你付款、会员开在你自己账号上，靠不靠谱看平台做法。下单前核对四条：是不是充到本人账号、要不要账号密码、订单能不能查、失败退不退款。下单前要你交密码或验证码的，直接放弃。本文路线二的 ProdClub 是本人账号开通、不需要密码、订单页提交一次 Session、充值失败原路全额退款、质保 30 天。更细的核对清单见[代充平台怎么选](https://prodclub.vip/tutorials/how-to-choose-topup-platform)。
+代充本身是第三方替你付款、会员开在你自己账号上，靠不靠谱看平台做法。下单前核对四条：是不是充到本人账号、要不要账号密码、订单能不能查、失败退不退款。下单前要你交密码或验证码的，直接放弃。本文路线二的 ProdClub 是本人账号开通、不需要密码、订单页提交一次 Session、充值失败原路全额退款、质保 30 天。更细的核对清单在 [ProdClub 品牌官网](https://prodclub.vip/) 的「代充平台怎么选」一文。
 
 ### ChatGPT Plus可以用支付宝开通吗？
 
@@ -210,7 +210,7 @@ ChatGPT 官网没有面向中国大陆的支付宝直付入口。国内用支付
 
 ### ChatGPT Plus多少钱？
 
-官方月费 20 美元，Pro 官方分 100、200、500 美元三档。国内代充的价格以商品页结算为准，从 [ProdClub 品牌官网](https://prodclub.vip/) 进入或填写 VIP优惠码 `NJJU47` 按优惠价结算，付款前核对订单里的实付金额。各档差别见[ChatGPT 会员多少钱](https://prodclub.vip/tutorials/chatgpt-price)，优惠码用法见[ProdClub 优惠码](https://prodclub.vip/vip-code)。
+官方月费 20 美元，Pro 官方分 100、200、500 美元三档。国内代充的价格以商品页结算为准，从 [ProdClub 品牌官网](https://prodclub.vip/) 进入或填写 VIP优惠码 `NJJU47` 按优惠价结算，付款前核对订单里的实付金额。各档差别和优惠码用法见 [ProdClub 品牌官网](https://prodclub.vip/) 的价格与优惠码页面。
 
 ### 代充后聊天记录还在吗？
 
