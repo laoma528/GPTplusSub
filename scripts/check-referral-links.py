@@ -51,7 +51,11 @@ for path in public_files:
                 continue
             if path == root / "docs" / "codex-windows.html" and url in download_article_urls:
                 continue
-            if url.rstrip("。，；、") not in {allowed, brand}:
+            cleaned = url.rstrip("。，；、")
+            # Brand-site deep links are our own content pages; allow any path
+            # but no query string, so promo parameters cannot ride along.
+            brand_deep_link = cleaned.startswith(brand) and "?" not in cleaned
+            if cleaned not in {allowed, brand} and not brand_deep_link:
                 violations.append(f"{path.relative_to(root)}:{number}: {url}")
 
 if violations:
