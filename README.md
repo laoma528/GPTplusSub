@@ -28,8 +28,6 @@
 | 想办虚拟卡来付 | [关于虚拟卡：不再单列为路线 ↓](#关于虚拟卡不再单列为路线) |
 | 想用 Apple Pay / Google Pay 付 | [关于 Apple Pay、Google Pay：钱包不是卡 ↓](#关于-apple-paygoogle-pay钱包不是卡) |
 
-已经是 Plus 想续费、付了钱没到账、还没定选哪档：[续费、取消和退款教程](https://gpt.528.im/billing.html) · [订单、开通、退款排障](https://gpt.528.im/order-help.html) · [常见问题 ↓](#常见问题)
-
 ## 路线一：支付宝买 Apple 礼品卡，在 iPhone 内购
 
 **开始前，先确认准备条件：**
