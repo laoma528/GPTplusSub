@@ -24,9 +24,11 @@
 | --- | --- |
 | 没有海外银行卡，想用支付宝开通 | [路线二：ChatGPT代充到自己的账号 ↓](#路线二三方代充丨充值到自己的账号) |
 | 有 iPhone / iPad，想自己充值 | [路线一：Apple 礼品卡内购 ↓](#路线一支付宝买-apple-礼品卡在-iphone-内购) |
-| 已经有 Plus，想续费 | [续费、取消和退款教程](https://gpt.528.im/billing.html) |
-| 已付款但账号还没到账 | [订单、开通、退款排障](https://gpt.528.im/order-help.html) |
-| 不确定选 Plus 还是 Pro、要花多少钱 | [常见问题 ↓](#常见问题) |
+| 想现申请一张海外银行卡来付 | [关于海外银行卡：卡点在申请，不在付款 ↓](#关于海外银行卡卡点在申请不在付款) |
+| 想办虚拟卡来付 | [关于虚拟卡：不再单列为路线 ↓](#关于虚拟卡不再单列为路线) |
+| 想用 Apple Pay / Google Pay 付 | [关于 Apple Pay、Google Pay：钱包不是卡 ↓](#关于-apple-paygoogle-pay钱包不是卡) |
+
+已经是 Plus 想续费、付了钱没到账、还没定选哪档：[续费、取消和退款教程](https://gpt.528.im/billing.html) · [订单、开通、退款排障](https://gpt.528.im/order-help.html) · [常见问题 ↓](#常见问题)
 
 ## 路线一：支付宝买 Apple 礼品卡，在 iPhone 内购
 
