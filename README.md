@@ -28,7 +28,7 @@
 | 想办虚拟卡来付 | [关于虚拟卡：不再单列为路线 ↓](#关于虚拟卡不再单列为路线) |
 | 想用 Apple Pay / Google Pay 付 | [关于 Apple Pay、Google Pay：钱包不是卡 ↓](#关于-apple-paygoogle-pay钱包不是卡) |
 
-## 最近更新
+## 最新动态
 
 - 12-23 [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval)
 - 12-21 [OpenAI 发布 GPT-Ada：先给选定的企业和研究机构，Plus / Pro 还没列入](https://prodclub.vip/tutorials/openai-voyager-gpt-ada)
