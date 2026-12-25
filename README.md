@@ -30,11 +30,11 @@
 
 ## 最新动态
 
+- 12-26 [OpenAI 再发用量重置：太平洋时间 12 月 25 日下午 1 点前落地，北京时间 12 月 26 日早上 5 点前](https://prodclub.vip/tutorials/usage-reset-dec-25)
 - 12-24 [ChatGPT 和 Codex 能给项目加声音了：付费计划网页和桌面端全球开放，API 还没有](https://prodclub.vip/tutorials/chatgpt-codex-sound-generation)
 - 12-23 [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval)
 - 12-21 [OpenAI 发布 GPT-Ada：先给选定的企业和研究机构，Plus / Pro 还没列入](https://prodclub.vip/tutorials/openai-voyager-gpt-ada)
 - 12-20 [ChatGPT 和 Codex 2027 年 1 月 15 日起不再支持 Intel Mac](https://prodclub.vip/tutorials/chatgpt-codex-intel-mac-support-ends)
-- 12-20 [ChatGPT 上线 Marketing 插件：品牌资料先存进一个 Space](https://prodclub.vip/tutorials/chatgpt-for-marketing-plugin)
 
 ## 路线一：支付宝买 Apple 礼品卡，在 iPhone 内购
 
