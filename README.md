@@ -114,7 +114,7 @@ OpenAI 的支付说明里也没把这两个钱包列为付款方式。结算页�
 
 ## 路线二：三方代充丨充值到自己的账号
 
-ProdClub 提供支付宝代充，Plus 权益进入自己的 ChatGPT 个人账号，不换号、不共享，不需要提供账号密码。
+ProdClub 提供支付宝 GPT代充，Plus 权益进入自己的 ChatGPT 个人账号，不换号、不共享，不需要提供账号密码。
 
 本文介绍的是 **Plus 1 个月商品**：核对账号和商品后下单付款，在原订单提交一次 Session，最快1分钟自动开通，质保30天。
 
@@ -210,7 +210,7 @@ ProdClub 提供支付宝代充，Plus 权益进入自己的 ChatGPT 个人账号
 
 ### ChatGPT Plus可以用支付宝开通吗？
 
-ChatGPT 官网没有面向中国大陆的支付宝直付入口。国内用支付宝开通有两条路：Apple 礼品卡 iPhone 内购，或者 ProdClub 支付宝代充到自己账号。见[支付宝买 Apple 礼品卡](https://gpt.528.im/alipay-apple-gift-card.html)和[支付宝购买 Plus 完整教程](https://gpt.528.im/alipay-plus.html)。
+ChatGPT Plus充值在官网没有面向中国大陆的支付宝直付入口。国内用支付宝开通有两条路：Apple 礼品卡 iPhone 内购，或者 ProdClub 支付宝代充到自己账号。见[支付宝买 Apple 礼品卡](https://gpt.528.im/alipay-apple-gift-card.html)和[支付宝购买 Plus 完整教程](https://gpt.528.im/alipay-plus.html)。
 
 ### GPT Plus代充需要提供账号密码吗？会换账号吗？
 
@@ -224,7 +224,7 @@ ChatGPT 官网没有面向中国大陆的支付宝直付入口。国内用支付
 
 在。代充是给本人账号开通会员，原来的聊天记录、记忆和项目都不变。记录不在的是成品号和共享号，那是别人的账号。
 
-### ChatGPT代充开通需要多久？
+### GPT代充开通需要多久？
 
 提交 Session 后系统自动开通，商家说明通常一两分钟到账，实际进度以订单页为准。见[支付宝购买 Plus 完整教程](https://gpt.528.im/alipay-plus.html)。
 
