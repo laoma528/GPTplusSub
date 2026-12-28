@@ -30,11 +30,11 @@
 
 ## 最新动态
 
+- 12-29 [Codex Cloud 能预览 iPhone 和 iPad 应用了：Plus、Pro、Business 可用，还不能直接装到手机上](https://prodclub.vip/tutorials/codex-cloud-iphone-ipad-preview)
 - 12-27 [OpenAI 第三轮用量重置：北京时间 12 月 28 日早上 8 点前落地](https://prodclub.vip/tutorials/usage-reset-dec-27)
 - 12-26 [OpenAI 第二轮用量重置：太平洋时间 12 月 26 日下午 4 点前落地，北京时间 12 月 27 日早上 8 点前](https://prodclub.vip/tutorials/usage-reset-dec-26)
 - 12-26 [OpenAI 再发用量重置：太平洋时间 12 月 25 日下午 1 点前落地，北京时间 12 月 26 日早上 5 点前](https://prodclub.vip/tutorials/usage-reset-dec-25)
 - 12-24 [ChatGPT 和 Codex 能给项目加声音了：付费计划网页和桌面端全球开放，API 还没有](https://prodclub.vip/tutorials/chatgpt-codex-sound-generation)
-- 12-23 [Codex CLI 0.180.0 发布：命令行可设推理强度，符合条件的 workspace-write 默认自动审批审查](https://prodclub.vip/tutorials/codex-cli-0-180-effort-auto-approval)
 
 ## 路线一：支付宝买 Apple 礼品卡，在 iPhone 内购
 
