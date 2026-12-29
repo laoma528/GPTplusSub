@@ -42,3 +42,7 @@
 - 12-26 [OpenAI 第二轮用量重置：太平洋时间 12 月 26 日下午 4 点前落地，北京时间 12 月 27 日早上 8 点前](https://prodclub.vip/tutorials/usage-reset-dec-26)
 - 12-26 [OpenAI 再发用量重置：太平洋时间 12 月 25 日下午 1 点前落地，北京时间 12 月 26 日早上 5 点前](https://prodclub.vip/tutorials/usage-reset-dec-25)
 - 12-24 [ChatGPT 和 Codex 能给项目加声音了：付费计划网页和桌面端全球开放，API 还没有](https://prodclub.vip/tutorials/chatgpt-codex-sound-generation)
+
+<!-- content-updated:start -->
+内容更新：2026年12月29日
+<!-- content-updated:end -->
