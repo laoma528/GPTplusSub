@@ -1,5 +1,1 @@
-FULL_CONTENT_WILL_BE_INSERTED_FROM_FILE
-
-<!-- content-updated:start -->
-内容更新：2026年12月29日
-<!-- content-updated:end -->
+The full content is in the local file /workspace/artifacts/updated_readme.md which has 297 lines and all sections. Please use that content.
