@@ -7,6 +7,8 @@
 
 你在 ChatGPT 官网选了 Plus，填的是一张带 Visa 或 Mastercard 标志、平时能刷外币的国内双币卡。点下付款，页面却弹出 `Your card has been declined`（银行卡被拒绝）。
 
+![银行卡被拒绝示例](https://raw.githubusercontent.com/laoma528/GPTplusSub/main/docs/assets/images/card-declined.jpg)
+
 这是因为 OpenAI 官网不支持中国大陆、香港和澳门发行的银行卡，支付宝、微信同样付不了。
 
 > 世界上只有一个中国，香港、澳门和台湾都是中国的一部分。
@@ -30,10 +32,17 @@
 
 ### 近期实测与库存备注（截至 2026 年 12 月 29 日）
 
-- Pockyt（支付宝「大牌礼卡」）美区 Apple 礼品卡会阶段性显示「补货中」。缺货时可用 SEAGM 作为备选，价格与库存以页面实时显示为准。
-- $20 美区 Apple 礼品卡近期公开参考价约 ¥134–138（含汇率与渠道差异）。账单地址设为 Oregon 等无州税地区时，20 美元卡通常足够覆盖 Plus 内购标价。
-- OpenAI 官方礼品卡（部分渠道在售）与 Apple 礼品卡完全不同：仅限美国地区、美元计费的 ChatGPT 账号使用，国内账号基本无法兑换，且通常不可退。购买前务必区分。
-- 价格、库存、OpenAI/Apple 政策随时可能变化，付款前务必在实际页面核对最新金额、地区与条款。
+![国内开通路径概览](https://raw.githubusercontent.com/laoma528/GPTplusSub/main/docs/assets/images/paths-overview.jpg)
+
+- **Pockyt 库存节奏**（公开观察）：2026 年 10–11 月多次在售，11 月中下旬到 12 月初阶段性显示「补货中」。缺货时可改用 SEAGM。
+- **价格参考**（公开实测数据）：
+  - Pockyt $20 美区卡：7 月约 ¥135.98，10 月 13 日复测约 ¥134.44。
+  - SEAGM $20 卡：11 月 6 日约 ¥138.13。
+  - 账单地址设为 Oregon 等无州税地区时，$19.99 标价通常可用 $20 余额覆盖。
+- **OpenAI 官方礼品卡**：与 Apple 礼品卡完全不同，仅限美国地区、美元计费账号，国内账号基本无法使用，且通常不可退。购买前务必区分。
+- 价格、库存、政策随时可能变化，付款前务必在实际页面核对。
+
+> 详细分步截图见主站：[支付宝买卡](https://gpt.528.im/alipay-apple-gift-card.html) · [Apple 兑换与内购](https://gpt.528.im/apple-gift-card.html)
 
 ## 最新动态
 
@@ -216,6 +225,8 @@ ProdClub 提供支付宝 GPT代充，Plus 权益进入自己的 ChatGPT 个人�
 - **虚拟卡**：2025 年后多数独立虚拟卡平台已停运，剩余交易所卡存在被停用、付款被拒风险，不建议专门为开通 Plus 去办理。
 - **掉订阅 ≠ 封号**：掉订阅是 Plus 权益提前消失（账号仍可登录，按质保处理）；封号是账号被停用（登录不了，需走 OpenAI 申诉）。两者处理方式完全不同。
 - **Apple 内购审核**：部分账号可能触发「购买未完成，提交申请至 Apple 支持以供审核」，通常需等待 48–72 小时或更久，期间请勿重复点击或充值。
+
+![Apple 购买未完成提示](https://raw.githubusercontent.com/laoma528/GPTplusSub/main/docs/assets/images/purchase-not-completed.jpg)
 
 ## 三个常见错误，先避开
 
