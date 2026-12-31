@@ -46,11 +46,11 @@
 
 ## 最新动态
 
+- 12-31 [OpenAI 又排了一轮用量重置：@thsottiaux 北京时间 12 月 31 日中午道歉并说「明天见」](https://prodclub.vip/tutorials/usage-reset-dec-31)
 - 12-30 [OpenAI 第五轮用量重置已开始落地：北京时间 12 月 30 日上午 10 点前覆盖完，之后暂时停一停](https://prodclub.vip/tutorials/usage-reset-dec-29)
 - 12-30 [Codex 给虚拟世界配音的例子来了：游泳池、空间站和翼装飞行，声音能跟着位置变](https://prodclub.vip/tutorials/codex-sound-generation-virtual-worlds)
 - 12-29 [OpenAI 第四轮用量重置：北京时间 12 月 29 日早上 8 点前落地，下一轮已预告、具体时刻未公布](https://prodclub.vip/tutorials/usage-reset-dec-28)
 - 12-29 [Codex Cloud 能预览 iPhone 和 iPad 应用了：Plus、Pro、Business 可用，还不能直接装到手机上](https://prodclub.vip/tutorials/codex-cloud-iphone-ipad-preview)
-- 12-27 [OpenAI 第三轮用量重置：北京时间 12 月 28 日早上 8 点前落地](https://prodclub.vip/tutorials/usage-reset-dec-27)
 
 ## 路线一：支付宝买 Apple 礼品卡，在 iPhone 内购
 
